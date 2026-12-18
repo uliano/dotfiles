@@ -349,6 +349,7 @@ fi
 [[ -d "/sw/cmake/bin" ]] && export PATH=/sw/cmake/bin:$PATH  # cmake 4.x da sorgente (build-devtools.sh)
 [[ -d "/sw/gdb/bin" ]] && export PATH=/sw/gdb/bin:$PATH      # gdb 17.x da sorgente (build-devtools.sh)
 [[ -d "/sw/claude-science/bin" ]] && export PATH=/sw/claude-science/bin:$PATH  # binario standalone Anthropic
+[[ -d "/sw/sigrok/bin" ]] && export PATH=/sw/sigrok/bin:$PATH  # sigrok-cli from git, for the Kingst LA5032 (build-sigrok.sh)
 
 # ====================================================================
 # PYENV CONFIGURATION
